@@ -40,22 +40,23 @@ copy the folder linux_app to the Atom system, compile and execute
 
 you will be seeing a menu like this
 
-> ==============================
-> [0]: Led control
-> [1]: Button Status Read
-> [2]: MICFILTER_CNTL
-> [3]: MICFILTER_RST
-> [4]: MICFILTER_ADJUST
-> [5]: OUTPUT1_SEL
-> [6]: MENU_OUTPUT2_SEL
-> [7]: MENU_BYPASS_SEL
-> [8]: MENU_SUB_FACTOR
-> [9]: MENU_DELAY_LENGHT
-> [10]: MENU_DOWNSAMPLE_MULT
-> [11]: MENU_ADAPT_WEIGHT
-> [12]: MENU_ADAPT_POS_TH
-> [13]: MENU_ADAPT_NEG_TH
-> [14]: WRITE COEFF
-> [15]: READ COEFF
-> [99]: Quit
-> Please input your selection:
+    ==============================
+    [0]: Led control
+    [1]: Button Status Read
+    [2]: MICFILTER_CNTL
+    [3]: MICFILTER_RST
+    [4]: MICFILTER_ADJUST
+    [5]: OUTPUT1_SEL
+    [6]: MENU_OUTPUT2_SEL
+    [7]: MENU_BYPASS_SEL
+    [8]: MENU_SUB_FACTOR
+    [9]: MENU_DELAY_LENGHT
+    [10]: MENU_DOWNSAMPLE_MULT
+    [11]: MENU_ADAPT_WEIGHT
+    [12]: MENU_ADAPT_POS_TH
+    [13]: MENU_ADAPT_NEG_TH
+    [14]: WRITE COEFF
+    [15]: READ COEFF
+    [99]: Quit
+    Please input your selection:`
+ 
