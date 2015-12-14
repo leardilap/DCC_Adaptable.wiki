@@ -14,6 +14,10 @@ open the Programmer and programm the device with the de2i_150_qsys_pcie.sof file
 
     Tools -> Programmer -> Add File -> Using JTAG mode -> Start Configuration
 
+after configuring the FPGA we need to restart the processor by typing in the terminal 
+
+    reboot
+
 ### 3. Configuring the Host Application
 
 Copy the Demonstrations/PCIe_SW_KIT/ folder from the Support CD into the Atom system
